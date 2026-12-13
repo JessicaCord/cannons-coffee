@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Ovo&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Ovo&display=swap");
 
 :root {
   --black: #000000;
@@ -26,308 +26,306 @@ html {
 }
 
 body {
-    color: var(--black);
-    background-color: var(--background);
-    font-family: var(--font-family);
-    font-size: 1.125rem;
-    line-height: 1.5;
-    margin: 0;
+  color: var(--black);
+  background-color: var(--background);
+  font-family: var(--font-family);
+  font-size: 1.125rem;
+  line-height: 1.5;
+  margin: 0;
 }
 
 h1 {
-    font-size: 3rem;
-    line-height: var(--line-height);
-    font-weight: var(--font-weight);
-    text-transform: var(--text-transform);
-    margin: 0;
+  font-size: 3rem;
+  line-height: var(--line-height);
+  font-weight: var(--font-weight);
+  text-transform: var(--text-transform);
+  margin: 0;
 }
 
 h2 {
-    font-size: 2.5rem;
-    line-height: var(--line-height);
-    font-weight: var(--font-weight);
-    text-transform: var(--text-transform);
+  font-size: 2.5rem;
+  line-height: var(--line-height);
+  font-weight: var(--font-weight);
+  text-transform: var(--text-transform);
 }
 
 h3 {
-    font-size: 1.75rem;
-    line-height: var(--line-height);
-    font-weight: var(--font-weight);
+  font-size: 1.75rem;
+  line-height: var(--line-height);
+  font-weight: var(--font-weight);
 }
 
 .container {
-    max-width: 1200px;
-    margin: 0 auto;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
 /* ____________________________________________________________________*/
 
 .button,
 .button1 {
-    display: inline-block;
-    color: var(--white);
-    border-radius: 8px;
-    text-decoration: none;
-    text-transform: var(--text-transform);
+  display: inline-block;
+  color: var(--white);
+  border-radius: 8px;
+  text-decoration: none;
+  text-transform: var(--text-transform);
 }
 
 .button {
-    background-color: var(--Vegan);
-    padding: 8px 15px;
+  background-color: var(--Vegan);
+  padding: 8px 15px;
 }
 
 .button1 {
-    background-color: var(--Catalina);
-    padding: 8px 12px;
+  background-color: var(--Catalina);
+  padding: 8px 12px;
 }
 
 /* ___Mobile (max-width: 649px)____________________________ */
 header {
-    background-color: var(--Catalina);
-    color: var(--white);
-    text-align: center;
-    padding: 20px 20px;
-    border-bottom: 5px solid var(--Sunglow);
+  background-color: var(--Catalina);
+  color: var(--white);
+  text-align: center;
+  padding: 20px 20px;
+  border-bottom: 5px solid var(--Sunglow);
 }
 
 header img {
-    display: block;
-    width: 150px;
-    margin: 0 auto;
+  display: block;
+  width: 150px;
+  margin: 0 auto;
 }
 
 header h1 {
-    max-width: 100%;
-    margin: 15px 25px;
+  max-width: 100%;
+  margin: 15px 25px;
 }
 
 nav {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 15px;
-    max-width: 100%;
-    margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  max-width: 100%;
+  margin: 0 auto;
 }
 
 nav a {
-    color: var(--white);
-    text-decoration: none;
-    text-transform: uppercase;
+  color: var(--white);
+  text-decoration: none;
+  text-transform: uppercase;
 }
 
 .opening {
-    background-color: var(--white);
-    padding: 35px 20px;
+  background-color: var(--white);
+  padding: 35px 20px;
 }
 
 .opening img {
-    display: block;
-    width: 100%;
-    height: auto;
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .opening-text {
-    min-width: 0;
+  min-width: 0;
 }
 
 .opening h2 {
-    margin: 25px 0;
+  margin: 25px 0;
 }
 
 .opening p {
-    margin-bottom: 25px;
+  margin-bottom: 25px;
 }
 
 .ourcoffee {
-    background-color: var(--LightBlue);
-    padding: 35px 20px;
-    border-bottom: 5px solid var(--Sunglow);
+  background-color: var(--LightBlue);
+  padding: 35px 20px;
+  border-bottom: 5px solid var(--Sunglow);
 }
 
 .ourcoffee h2 {
-    margin: 15px 0 35px;
+  margin: 15px 0 35px;
 }
 
 .coffee-items {
-    display: flex;
-    flex-direction: column;
-    gap: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
 }
 
 .coffee-item {
-    min-width: 0;
+  min-width: 0;
 }
 
 .coffee-item h3 {
-    margin: 15px 0;
+  margin: 15px 0;
 }
 
 .coffee-item img {
-    display: block;
-    width: 100%;
-    height: auto;
-    border-radius: 8px;
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
 }
 
 .coffee-item p {
-    font-size: 1rem;
-    line-height: 1.5;
+  font-size: 1rem;
+  line-height: 1.5;
 }
 
 footer {
-    text-align: center;
-    padding: 25px 20px;
+  text-align: center;
+  padding: 25px 20px;
 }
 
 footer img {
-    display: block;
-    width: 180px;
-    max-width: 100%;
-    height: auto;
-    margin: 0 auto;
+  display: block;
+  width: 180px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
 }
 
 footer p {
-    color: var(--white);
-    font-size: 0.75rem;
-    margin-top: 15px;
+  color: var(--white);
+  font-size: 0.75rem;
+  margin-top: 15px;
 }
 
 .late {
-    border-top: 5px solid var(--Sunglow);
+  border-top: 5px solid var(--Sunglow);
 }
-
 
 /* ___Tablet________________________________ */
 @media (min-width: 650px) {
-    header {
-        display: flex;
-        flex-wrap: wrap;
-        align-items: center;
-        justify-content: center;
-        column-gap: 15px;
-        row-gap: 10px;
-        padding: 20px;
-    }
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    column-gap: 15px;
+    row-gap: 10px;
+    padding: 20px;
+  }
 
-    header img {
-        width: 100px;
-        margin: 0;
-    }
+  header img {
+    width: 100px;
+    margin: 0;
+  }
 
-    header h1 {
-        max-width: none;
-        margin: 0;
-        white-space: nowrap;
-    }
+  header h1 {
+    max-width: none;
+    margin: 0;
+    white-space: nowrap;
+  }
 
-    nav {
-        width: 100%;
-        max-width: none;
-        margin: 0;
-        gap: 20px;
-    }
+  nav {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    gap: 20px;
+  }
 
-    .opening {
-        display: flex;
-        padding: 0;
-    }
+  .opening {
+    display: flex;
+    padding: 0;
+  }
 
-    .opening img {
-        width: 50%;
-    }
+  .opening img {
+    width: 50%;
+  }
 
-    .opening-text {
-        padding: 20px;
-    }
+  .opening-text {
+    padding: 20px;
+  }
 
-    .coffee-items {
-        flex-direction: row;
-        flex-wrap: wrap;
-        gap: 30px 20px;
-    }
+  .coffee-items {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 30px 20px;
+  }
 
-    .coffee-item {
-        flex: 0 0 calc((100% - 20px) / 2);
-    }
+  .coffee-item {
+    flex: 0 0 calc((100% - 20px) / 2);
+  }
 
-    footer img {
-        width: 200px;
-    }
+  footer img {
+    width: 200px;
+  }
 
-    .late {
-        border-top: 5px solid var(--Sunglow);
-    }
+  .late {
+    border-top: 5px solid var(--Sunglow);
+  }
 }
 
 /* ___Desktop_______________________________________________ */
 @media (min-width: 1000px) {
-    header {
-        max-width: 900px;
-        margin: 0 auto;
-        display: flex;
-        flex-wrap: nowrap;
-        align-items: flex-end;
-        justify-content: space-between;
-        gap: 10px;
-        padding: 15px 10px;
-    }
+  header {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 15px 10px;
+  }
 
-    nav {
-        width: auto;
-        flex-wrap: nowrap;
-        margin-left: auto;
-        gap: 10px;
-    }
+  nav {
+    width: auto;
+    flex-wrap: nowrap;
+    margin-left: auto;
+    gap: 10px;
+  }
 
-    nav a {
-        font-size: 0.75rem;
-    }
-    
-    .opening {
-        max-width: 900px;
-        margin: 0 auto;
-        display: flex;
-        align-items: stretch;
-    }
+  nav a {
+    font-size: 0.75rem;
+  }
 
-    .opening-text {
-        display: flex;
-        flex-direction: column;
-        align-items: flex-start;
-        justify-content: center;
-    }
+  .opening {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    align-items: stretch;
+  }
 
-    .ourcoffee {
-        max-width: 900px;
-        margin: 0 auto;
-    }
+  .opening-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+  }
 
-    .coffee-items {
-        display: flex;
-        flex-direction: row;
-    }
+  .ourcoffee {
+    max-width: 900px;
+    margin: 0 auto;
+  }
 
-    .coffee-item {
-        flex: 1;
-    }
+  .coffee-items {
+    display: flex;
+    flex-direction: row;
+  }
 
-    .coffee-item img {
-        height: 135px;
-    }
+  .coffee-item {
+    flex: 1;
+  }
 
-    footer {
-        text-align: center;
-        padding: 25px 20px;
-    }
+  .coffee-item img {
+    height: 135px;
+  }
 
-    footer img {
-        width: 200px;
-    }
+  footer {
+    text-align: center;
+    padding: 25px 20px;
+  }
 
-    /* .late {
+  footer img {
+    width: 200px;
+  }
+
+  /* .late {
         border-top: 5px solid var(--Sunglow);
     } */
-    
 }
