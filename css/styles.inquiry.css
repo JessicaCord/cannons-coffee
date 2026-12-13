@@ -1,0 +1,276 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Ovo&display=swap");
+
+:root {
+  --black: #000000;
+  --Catalina: #06327d;
+  --Bluetiful: #2b70e4;
+  --Vegan: #209d5c;
+  --Sunglow: #ffd034;
+  --white: #ffffff;
+  --line-height: 1.1667;
+  --font-weight: 300;
+  --text-transform: uppercase;
+  --font-family: "Montserrat", sans-serif;
+  --background: #063270;
+}
+
+html {
+  box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+body {
+  color: var(--black);
+  font-family: var(--font-family);
+  font-size: 12px;
+  background-color: var(--Catalina);
+  margin: 0;
+}
+
+.container,
+.inquiryContainer {
+  width: 100%;
+  margin: 0 auto;
+}
+
+header {
+  background-color: var(--Catalina);
+  color: var(--white);
+  text-align: center;
+  padding: 20px;
+  border-bottom: 5px solid var(--Sunglow);
+}
+
+header img {
+  display: block;
+  width: 150px;
+  margin: 0 auto;
+}
+
+header h1 {
+  max-width: 100%;
+  margin: 15px 25px;
+  font-size: 18px;
+  font-weight: var(--font-weight);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  max-width: 100%;
+  margin: 0 auto;
+  font-size: 8px;
+}
+
+nav a {
+  color: var(--white);
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+form {
+  background-color: var(--white);
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+form h1,
+form h2 {
+  font-size: 17px;
+  line-height: var(--line-height);
+  font-weight: var(--font-weight);
+  text-transform: var(--text-transform);
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="password"] {
+  width: 50%;
+  padding: 5px;
+  font-size: 12px;
+  border-radius: 6px;
+}
+
+textarea {
+  width: 60%;
+  padding: 5px;
+  font-size: 12px;
+  border-radius: 6px;
+}
+
+select {
+  width: 40%;
+  padding: 5px;
+  font-size: 12px;
+  border-radius: 6px;
+}
+
+fieldset {
+  text-align: left;
+}
+
+input[type="radio"] {
+  width: auto;
+  margin: 0 5px 0 0;
+  padding: 0;
+}
+
+button {
+  display: inline-block;
+  color: var(--black);
+  background-color: var(--Sunglow);
+  border-radius: 6px;
+  text-decoration: none;
+  text-transform: var(--text-transform);
+  padding: 4px 10px;
+  margin-top: 8px;
+  font-size: 12px;
+}
+
+#message {
+  color: var(--white);
+  text-align: center;
+  margin: 0;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: var(--Catalina);
+  color: var(--white);
+  border-top: 5px solid var(--Sunglow);
+}
+
+footer img {
+  display: block;
+  width: 180px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+footer p {
+  color: var(--white);
+  font-size: 8px;
+}
+
+
+/* ___Tablet_____ */
+@media (min-width: 650px) {
+  body {
+    font-size: 20px;
+  }
+
+  header img {
+    width: 200px;
+  }
+
+  header h1 {
+    font-size: 38px;
+  }
+
+  nav {
+    gap: 19px;
+    font-size: 16px;
+  }
+
+  form {
+    padding: 30px;
+  }
+
+  form h1,
+  form h2 {
+    font-size: 26px;
+  }
+
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"],
+  input[type="password"] {
+    width: 30%;
+    padding: 8px;
+    font-size: 1rem;
+    border-radius: 8px;
+  }
+
+  textarea {
+    width: 50%;
+    padding: 8px;
+    font-size: 1rem;
+    border-radius: 8px;
+  }
+
+  select {
+    width: 30%;
+    padding: 8px;
+    font-size: 1rem;
+    border-radius: 8px;
+  }
+
+  button {
+    font-size: 14px;
+  }
+
+  footer img {
+    width: 200px;
+  }
+
+  footer p {
+    font-size: 14px;
+  }
+}
+
+
+/* ___Desktop_____ */
+@media (min-width: 1000px) {
+  body {
+    font-size: 32px;
+  }
+
+  header img {
+    width: 300px;
+  }
+
+  header h1 {
+    font-size: 74px;
+  }
+
+  nav {
+    font-size: 24px;
+  }
+
+  form {
+    padding: 40px;
+  }
+
+  form h1,
+  form h2 {
+    font-size: 34px;
+  }
+
+  select {
+    width: 25%;
+    font-size: 1.3rem;
+  }
+
+  button {
+    font-size: 24px;
+  }
+
+  footer img {
+    width: 300px;
+  }
+
+  footer p {
+    font-size: 24px;
+  }
+}
