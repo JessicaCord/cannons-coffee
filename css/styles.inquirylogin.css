@@ -7,11 +7,12 @@
   --Vegan: #209d5c;
   --Sunglow: #ffd034;
   --white: #ffffff;
+  --LightBlue: #cadbf8;
   --line-height: 1.1667;
   --font-weight: 300;
   --text-transform: uppercase;
   --font-family: "Montserrat", sans-serif;
-  --background: #063270;
+}
 }
 
 html {
@@ -76,7 +77,7 @@ nav a {
 }
 
 form {
-  background-color: var(--white);
+  background-color: var(--LightBlue);
   padding: 20px;
   max-width: 1200px;
   margin: 0 auto;
@@ -272,5 +273,17 @@ footer p {
 
   footer p {
     font-size: 24px;
+  }
+
+  footer {
+    border-top: 5px solid var(--Sunglow);
+    max-width: 1240px;
+    margin: 0 auto;
+  }
+
+   header {
+    border-bottom: 5px solid var(--Sunglow);
+    max-width: 1240px;
+    margin: 0 auto;
   }
 }
