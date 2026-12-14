@@ -43,12 +43,12 @@
 
             <div>
                 <label for="comments"> Comments: </label>
-                <textarea id="comments" name="comments" rows="3" cols="25"> ... </textarea>
+                <textarea id="comments" name="comments" rows="1" cols="10"></textarea>
             </div> <br />
 
             <div>
                 <label for="coffeeFlavor"> Favorite Coffee Flavor: </label>
-                <select id="coffeeFlavor" name="coffeeFlavor">
+                <select id="coffeeFlavor" name="coffeeFlavor" required>
                     <option value=""> -- Select One -- </option>
                     <option value="vanilla"> Vanilla </option>
                     <option value="mocha"> Mocha </option>
@@ -61,8 +61,10 @@
 
             <fieldset>
                 <legend> Interested in: </legend>
-                <label> <input type="radio" name="interested" value="buyingCoffee"> Buying Coffee </label> <br>
-                <label> <input type="radio" name="interested" value="employment"> Employment </label> <br>
+                <label> <input type="radio" name="interested" value="buying coffee" required> Buying Coffee </label>
+                <br>
+                <label> <input type="radio" name="interested" value="seeking employment"> Seeking Employment </label>
+                <br>
             </fieldset>
 
             <button type="submit"> Submit </button>

@@ -11,4 +11,6 @@ form.addEventListener("submit", function (event) {
     const message = `Thank you ${dataObject.name}! We appreciate your interest in ${dataObject.interested}. Your favorite coffee flavor is ${dataObject.coffeeFlavor} and your comments are ${dataObject.comments}. We will soon contact you at ${dataObject.email} or ${dataObject.phone}.`;
 
     document.querySelector("#message").textContent = message;
+
+    form.hidden = true;
 });

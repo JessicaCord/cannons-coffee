@@ -15,4 +15,6 @@ form.addEventListener("submit", function (event) {
     const message = `Welcome, ${dataObject.name}! You are logged in!`;
 
     document.querySelector("#message").textContent = message;
+
+    form.hidden = true;
 });
